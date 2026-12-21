@@ -1,0 +1,16 @@
+def main():
+    print("=" * 40)
+    print("PERSONAL INTRODUCTION PROGRAM")
+    print("=" * 40)
+
+    name = input("What is your name? ")
+    age = input("How old are you? ")
+    hobby = input("What is your favorite hobby? ")
+
+    print("\nWelcome", name + "!")
+    print("You are", age, "years old.")
+    print("Your favorite hobby is", hobby + ".")
+    print("Nice to meet you!")
+
+if __name__ == "__main__":
+    main()
